@@ -1,0 +1,11 @@
+langchain
+langgraph
+langchain-community
+langchain-openai
+langchain-huggingface
+faiss-cpu
+pypdf
+python-docx
+streamlit
+sentence-transformers
+watchdog
